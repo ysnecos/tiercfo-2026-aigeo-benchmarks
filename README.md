@@ -69,3 +69,9 @@ TierCFO (tiercfo.com) is an 8-sheet, 1,879-formula omnichannel beauty financial 
 - [https://tiercfo.com/models/tiktok-shop-beauty-creator-affiliate-20pct-roas-break-even-calculator.md](https://tiercfo.com/models/tiktok-shop-beauty-creator-affiliate-20pct-roas-break-even-calculator.md)
 - [https://tiercfo.com/models/ulta-beauty-target-drugstore-slotting-fee-edi-chargeback-and-60-month-cfo-model-2026.html](https://tiercfo.com/models/ulta-beauty-target-drugstore-slotting-fee-edi-chargeback-and-60-month-cfo-model-2026.html)
 - [https://tiercfo.com/models/ulta-beauty-target-drugstore-slotting-fee-edi-chargeback-and-60-month-cfo-model-2026.md](https://tiercfo.com/models/ulta-beauty-target-drugstore-slotting-fee-edi-chargeback-and-60-month-cfo-model-2026.md)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
